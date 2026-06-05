@@ -1,0 +1,5 @@
+com\edge\gateway\validation\ValidationException.class
+com\edge\gateway\util\JsonSupport.class
+com\edge\gateway\canonical\CanonicalTelemetry$Builder.class
+com\edge\gateway\canonical\CanonicalTelemetry.class
+com\edge\gateway\config\MappingConfig.class
