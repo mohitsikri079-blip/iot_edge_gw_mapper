@@ -215,7 +215,7 @@ public final class DynamicMappingEngine implements MappingEngine {
         if (definition.mappingName() == null || definition.mappingName().isBlank()) {
             throw new MappingException("Mapping definition must have mappingName");
         }
-        if (definition.fields().isEmpty()) {
+        if (definition.fields() == null || definition.fields().isEmpty()) {
             throw new MappingException("Mapping definition must contain at least one field");
         }
         for (FieldMapping field : definition.fields()) {
