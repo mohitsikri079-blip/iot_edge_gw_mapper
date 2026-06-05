@@ -10,7 +10,14 @@ import java.util.UUID;
 
 /**
  * A canonical representation of telemetry data.
- */
+ * @param traceId A unique identifier for the telemetry trace.
+ * @param sensorId The identifier of the sensor that produced the telemetry.
+ * @param entityId The identifier of the entity associated with the telemetry.
+ * @param entityType The type of the entity (e.g., "Device", "Asset").
+ * @param payload The actual telemetry data as a JSON node.
+ * @param metadata Additional metadata about the telemetry, stored as key-value pairs in a JSON object.
+ * @param receivedAt The timestamp when the telemetry was received, in ISO-8601 format.      
+ */ 
 public record CanonicalTelemetry(
         String traceId,
         String sensorId,
@@ -36,6 +43,9 @@ public record CanonicalTelemetry(
         return new Builder();
     }
 
+    /**
+     * A builder for creating instances of {@link CanonicalTelemetry}.
+     */
     public static final class Builder {
         private String traceId = UUID.randomUUID().toString();
         private String sensorId;
